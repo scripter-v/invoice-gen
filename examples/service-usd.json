@@ -1,0 +1,49 @@
+{
+  "title": "INVOICE",
+  "invoice_number": "DEMO-USD-001",
+  "issue_date": "2026-07-01",
+  "due_date": "2026-07-15",
+  "seller": {
+    "title": "Northstar Demo Studio LLC",
+    "lines": [
+      "Registration No: DEMO-1001",
+      "100 Example Avenue, Suite 400",
+      "Fiction City, FC 10000",
+      "billing@northstar-demo.example.test"
+    ]
+  },
+  "bill_to": {
+    "title": "Acme Example Ltd.",
+    "lines": [
+      "accounts-payable@acme-example.example.test",
+      "42 Sample Road",
+      "Demo Town, DT 42424"
+    ]
+  },
+  "items": [
+    {
+      "description": "Product design consultation",
+      "quantity": 12,
+      "rate": 95
+    },
+    {
+      "description": "Prototype review session",
+      "quantity": 3,
+      "rate": 125
+    }
+  ],
+  "tax_rate": 0,
+  "money": {
+    "symbol": "$",
+    "symbol_position": "prefix",
+    "symbol_separator": "",
+    "thousands_separator": ",",
+    "decimal_separator": ".",
+    "precision": 2
+  },
+  "notes": "Thank you for your business.",
+  "terms": [
+    "Payment is due within 14 days.",
+    "Please include the invoice number with the payment."
+  ]
+}

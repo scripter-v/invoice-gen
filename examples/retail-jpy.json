@@ -1,0 +1,55 @@
+{
+  "title": "TAX INVOICE",
+  "invoice_number": "DEMO-JPY-003",
+  "issue_date": "2026-07-01",
+  "due_date": "2026-07-08",
+  "seller": {
+    "title": "Example Workshop Co.",
+    "lines": [
+      "Store No: DEMO-3003",
+      "5-5-5 Sample Block",
+      "Example Ward, Tokyo 100-0000",
+      "receipts@example-workshop.example.test"
+    ]
+  },
+  "bill_to": {
+    "title": "Sample Retail Buyer",
+    "lines": [
+      "Purchasing Desk",
+      "77 Test Market Street",
+      "Osaka 530-0000"
+    ]
+  },
+  "items": [
+    {
+      "description": "Handmade display stand",
+      "quantity": 3,
+      "rate": 4800
+    },
+    {
+      "description": "Custom packaging adjustment",
+      "quantity": 1,
+      "rate": 1200,
+      "amount": 1000
+    },
+    {
+      "description": "Local delivery",
+      "quantity": 1,
+      "rate": 950
+    }
+  ],
+  "tax_rate": 10,
+  "money": {
+    "symbol": "JPY",
+    "symbol_position": "suffix",
+    "symbol_separator": " ",
+    "thousands_separator": ",",
+    "decimal_separator": ".",
+    "precision": 0
+  },
+  "notes": "Amounts are rounded to whole yen.",
+  "terms": [
+    "Payment due on receipt.",
+    "Please contact billing for any delivery adjustments."
+  ]
+}

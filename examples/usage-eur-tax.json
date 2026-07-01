@@ -1,0 +1,55 @@
+{
+  "title": "INVOICE",
+  "invoice_number": "DEMO-EUR-002",
+  "issue_date": "2026-07-01",
+  "due_date": "2026-07-31",
+  "seller": {
+    "title": "Example Cloud Services GmbH",
+    "lines": [
+      "VAT ID: EU-DEMO-2002",
+      "8 Placeholder Platz",
+      "10115 Berlin, Exampleland",
+      "billing@example-cloud.example.test"
+    ]
+  },
+  "bill_to": {
+    "title": "Demo Analytics Cooperative",
+    "lines": [
+      "Finance Department",
+      "19 Synthetic Street",
+      "75000 Paris, Exampleland"
+    ]
+  },
+  "items": [
+    {
+      "description": "Compute usage, standard nodes\nRegion: example-west-1",
+      "quantity": 18.75,
+      "rate": 42.375
+    },
+    {
+      "description": "Managed database storage, TB-month",
+      "quantity": 2.5,
+      "rate": 118.4
+    },
+    {
+      "description": "Support plan",
+      "quantity": 1,
+      "amount": 150,
+      "rate": 150
+    }
+  ],
+  "tax_rate": 8.875,
+  "money": {
+    "symbol": "EUR",
+    "symbol_position": "suffix",
+    "symbol_separator": " ",
+    "thousands_separator": ".",
+    "decimal_separator": ",",
+    "precision": 2
+  },
+  "notes": "Usage period: June 1, 2026 to June 30, 2026.",
+  "terms": [
+    "Bank transfer is preferred.",
+    "Late payments may pause non-critical services."
+  ]
+}
