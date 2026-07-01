@@ -46,6 +46,9 @@ Synthetic examples live in [examples](examples):
 - [retail-jpy.json](examples/retail-jpy.json): whole-unit currency
   (`precision: 0`) and explicit `amount`.
 
+A generated PDF preview is included at
+[examples/usage-eur-tax.pdf](examples/usage-eur-tax.pdf).
+
 The same examples are embedded into the binary:
 
 ```sh
